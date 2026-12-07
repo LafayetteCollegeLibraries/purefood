@@ -149,8 +149,16 @@ figcaption {
   padding-right: 20px;
 }
 
-.nav-pills > li > a {
-  background-color: #ffffff;
+.nav-pills {
+  margin-bottom: 0px;
+  
+  .panel-body  {
+    padding: 10px;
+
+    a {
+      background-color: #ffffff;
+    }
+  }
 }
 
 #content {
@@ -168,6 +176,7 @@ figcaption {
 
 #breadcrumbs {
   font-weight: inherit;
+  margin-bottom: 0px;
 }
 
 #notes {
