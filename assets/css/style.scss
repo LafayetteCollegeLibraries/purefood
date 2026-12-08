@@ -176,7 +176,6 @@ figcaption {
 
 #breadcrumbs {
   font-weight: inherit;
-  margin-bottom: 0px;
 }
 
 #notes {
@@ -224,4 +223,9 @@ figcaption {
 .section-title {
   font-style: italic;
   font-weight: 100;
+}
+
+ul.breadcrumb {
+  margin-bottom: 0px;
+  background-color: #ffffff;
 }
