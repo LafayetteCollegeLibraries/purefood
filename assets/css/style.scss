@@ -7,7 +7,7 @@ body {
 }
 
 body {
-  background-color: #a2998b;
+  background-color: #7d7364;
   color: #000002;
   font-family: "Roboto", sans-serif;
   font-size: 16px;
@@ -28,7 +28,7 @@ h6 {
 }
 
 a {
-  color: #4ea8d8;
+  color: #257DAD;
 
   &:hover, &:focus {
     color: #1d5f83;
@@ -46,7 +46,7 @@ figcaption {
 }
 
 #title h1 {
-  color: #e8e6e2;
+  color: #ffffff;
   font-weight: bold;
 }
 
@@ -149,8 +149,16 @@ figcaption {
   padding-right: 20px;
 }
 
-.nav-pills > li > a {
-  background-color: #ffffff;
+.nav-pills {
+  margin-bottom: 0px;
+  
+  .panel-body  {
+    padding: 10px;
+
+    a {
+      background-color: #ffffff;
+    }
+  }
 }
 
 #content {
@@ -215,4 +223,9 @@ figcaption {
 .section-title {
   font-style: italic;
   font-weight: 100;
+}
+
+ul.breadcrumb {
+  margin-bottom: 0px;
+  background-color: #ffffff;
 }
